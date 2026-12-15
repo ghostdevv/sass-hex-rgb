@@ -1,6 +1,7 @@
 # Sass Hex (to) RGB
 
-> This package is compatible with both SASS and SCSS
+> [!NOTE]
+> You're likely better off using the [`sass:color`](https://sass-lang.com/documentation/modules/color/) module directly - this is only maintained as I have an old project using it
 
 A way to convert hex values to rgb in sass. The main reason this package exists is to get raw rgb values (e.g. 255, 255, 255) instead of a rgb value wrapped in a function. We also include functions to convert to rgb and rgba.
 
@@ -33,8 +34,3 @@ A way to convert hex values to rgb in sass. The main reason this package exists 
     ```
 
 > Note: I wanted to add `fromValues` as a function, but was unable to as the overhead of splitting the values and converting to a number is large. If anyone has a better idea please submit a [pr](https://github.com/ghostdevv/sass-hex-rgb/pulls)
-
-# Support
-
-- Join the [discord](https://discord.gg/2Vd4wAjJnm)<br>
-- Create a issue on the [github](https://github.com/ghostdevv/sass-hex-rgb)
