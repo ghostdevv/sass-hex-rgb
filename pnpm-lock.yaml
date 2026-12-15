@@ -185,6 +185,9 @@ importers:
 
   .:
     devDependencies:
+      prettier:
+        specifier: ^3.10.3
+        version: 3.10.3
       sass:
         specifier: ^1.54.2
         version: 1.109.0
@@ -299,6 +302,11 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
+    engines: {node: '>=14'}
+    hasBin: true
+
   readdirp@5.1.1:
     resolution: {integrity: sha512-Kko+Y5XQ6fM+Ce3dq3m9YGxnacYZYl9cA1wZjaF3Vbry2L3i1qVg8+CAgNPsXRArPMUMCaOR7oa9Nqntc43JKA==}
     engines: {node: '>= 20.19.0'}
@@ -393,6 +401,8 @@ snapshots:
 
   picomatch@4.0.7:
     optional: true
+
+  prettier@3.10.3: {}
 
   readdirp@5.1.1: {}
 

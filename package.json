@@ -16,7 +16,9 @@
     "url": "https://github.com/ghostdevv/sass-hex-rgb.git/issues"
   },
   "scripts": {
-    "dev": "sass dev/test.scss:dev/test.output.css --watch --no-source-map"
+    "dev": "sass dev/test.scss:dev/test.output.css --watch --no-source-map",
+    "check": "prettier --check .",
+    "fix": "prettier --write ."
   },
   "homepage": "https://github.com/ghostdevv/sass-hex-rgb.git#readme",
   "files": [
@@ -26,6 +28,7 @@
   ],
   "packageManager": "pnpm@12.29.0",
   "devDependencies": {
+    "prettier": "^3.10.3",
     "sass": "^1.54.2"
   }
 }
