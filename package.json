@@ -10,7 +10,10 @@
 		"type": "git",
 		"url": "git+https://github.com/ghostdevv/sass-hex-rgb.git.git"
 	},
-	"author": "GHOST ghostdevbusiness@gmail.com",
+	"author": {
+		"name": "Willow (GHOST)",
+		"url": "https://willow.sh"
+	},
 	"license": "MIT",
 	"bugs": {
 		"url": "https://github.com/ghostdevv/sass-hex-rgb.git/issues"
