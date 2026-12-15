@@ -1,4 +1,4 @@
-@use 'node_modules/sass-hex-rgb' as rgb;
+@use '../' as rgb;
 
 $values: rgb.toValues(#fff);
 

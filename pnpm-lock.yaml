@@ -189,7 +189,7 @@ importers:
         specifier: ^3.10.3
         version: 3.10.3
       sass:
-        specifier: ^1.54.2
+        specifier: ^1.109.0
         version: 1.109.0
 
 packages:
