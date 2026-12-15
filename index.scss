@@ -1,9 +1,17 @@
+@use 'sass:color';
+
 @function toValues($colour) {
-	@return red($colour) + ', ' + green($colour) + ', ' + blue($colour);
+	@return color.channel($colour, 'red', $space: rgb) + ', ' +
+		color.channel($colour, 'green', $space: rgb) + ', ' +
+		color.channel($colour, 'blue', $space: rgb);
 }
 
 @function toRGB($colour) {
-	@return rgb(red($colour), green($colour), blue($colour));
+	@return rgb(
+		color.channel($colour, 'red', $space: rgb),
+		color.channel($colour, 'green', $space: rgb),
+		color.channel($colour, 'blue', $space: rgb)
+	);
 }
 
 @function toRGBA($colour, $alpha: 1) {
