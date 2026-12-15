@@ -3,5 +3,5 @@
 $values: rgb.toValues(#fff);
 
 .test {
-    --values: #{$values};
+	--values: #{$values};
 }
